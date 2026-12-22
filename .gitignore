@@ -1,0 +1,59 @@
+# CodeExplain AI - .gitignore
+
+# Python Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch and Hugging Face checkpoints & weights
+models/checkpoints/
+models/best_codet5_model/
+*.pt
+*.bin
+*.safetensors
+checkpoint-*/
+
+# Datasets (Keep raw large downloads uncommitted)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Outputs & Logs
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/eval_results/*
+!outputs/eval_results/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Development files
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+
+# Large datasets and trained models
+data/
+models/
+outputs/
+
+# IDE files
+.vscode/
+.idea/
